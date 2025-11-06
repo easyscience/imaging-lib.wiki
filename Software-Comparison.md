@@ -7,9 +7,9 @@ List of softwares: <br>
 [ToFImaging] - Python library from PSI <br> 
 [EasyImaging] - GUI and Python library from ESS using both RITS and NCrystal <br>
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| | **GUI-RITS** | **nbrag** |
+| ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
 
 
