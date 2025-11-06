@@ -17,6 +17,11 @@ List of softwares: <br>
 | Multiple fitting engines      | ❌ | ❌ | ❌ | ❌ | ✅ |
 | SANS support |                | ❌ | ✅ | ❌ | ❌ | ❌ |
 
+| | **GUI-RITS** | **nbrag** | **iBeatles** | **ToFImaging** | **EasyImaging** |
+|:---|---|---|---|---|
+| Python Library                | | | | | |
+
+
 <!--- links --->
 [GUI-RITS]: https://mlfinfo.jp/bl22/en/GUI-RITS.html
 [nbragg]: https://github.com/TsvikiHirsh/nbragg
