@@ -1,4 +1,4 @@
-### Neutron Bragg-Edge fitting softwares
+### Comparison of Bragg-Edge fitting softwares
 
 List of softwares: <br>
 [GUI-RITS] - GUI software from J-PARC based on RITS <br>
@@ -7,10 +7,8 @@ List of softwares: <br>
 [ToFImaging] - Python library from PSI <br> 
 [EasyImaging] - GUI and Python library from ESS using both RITS and NCrystal <br>
 
-## Comparison of softwares
-
 | | **GUI-RITS** | **nbrag** | **iBeatles** | **ToFImaging** | **EasyImaging** |
-|:-|-|-|-|-|
+|:--|--|--|--|--|
 | Python Library                | ❌ | ✅ | ❌ | ✅ | ✅ |
 | Grapical User Interface (GUI) | ✅ | ❌ | ✅ | ❌ | ✅ |
 | Maintained |                  | ✅ | ✅ | ❌ | ❌ | ✅ |
