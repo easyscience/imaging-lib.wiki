@@ -10,7 +10,12 @@ List of softwares: <br>
 | | **GUI-RITS** | **nbrag** | **iBeatles** | **ToFImaging** | **EasyImaging** |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Python Library                | ❌ | ✅ | ❌ | ✅ | ✅ |
-| | Content Cell  | Content Cell  | Content Cell | Content Cell | Content Cell |
+| Grapical User Interface (GUI) | ✅ | ❌ | ✅ | ❌ | ✅ |
+| Maintained |                  | ✅ | ✅ | ❌ | ❌ | ✅ |
+| Selection of ROI |            | ❌ | ❌ | ✅ | ❌ | ✅ |
+| Multiple physics backends     | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Multiple fitting engines      | ❌ | ❌ | ❌ | ❌ | ✅ |
+| SANS support |                | ❌ | ✅ | ❌ | ❌ | ❌ |
 
 
 <!--- links --->
