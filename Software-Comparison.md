@@ -13,6 +13,7 @@ List of softwares: <br>
 | Grapical User Interface (GUI) | ✅ | ❌ | ✅ | ❌ | ✅ |
 | Maintained                    | ✅ | ❌ | ❌ | ❌ | ✅ |
 | Selection of ROI              | ❌ | ❌ | ✅ | ❌ | ✅ |
+| MacOS support                 | ❌ | ✅ | ✅ | ✅ | ✅ |
 | Multiple physics backends     | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Multiple fitting engines      | ❌ | ❌ | ❌ | ❌ | ✅ |
 | SANS support                  | ❌ | ✅ | ❌ | ❌ | ❌ |
