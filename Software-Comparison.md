@@ -11,11 +11,11 @@ List of softwares: <br>
 | :------------- | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
 | Python Library                | ❌ | ✅ | ❌ | ✅ | ✅ |
 | Grapical User Interface (GUI) | ✅ | ❌ | ✅ | ❌ | ✅ |
-| Maintained |                  | ✅ | ✅ | ❌ | ❌ | ✅ |
-| Selection of ROI |            | ❌ | ❌ | ✅ | ❌ | ✅ |
+| Maintained                    | ✅ | ✅ | ❌ | ❌ | ✅ |
+| Selection of ROI              | ❌ | ❌ | ✅ | ❌ | ✅ |
 | Multiple physics backends     | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Multiple fitting engines      | ❌ | ❌ | ❌ | ❌ | ✅ |
-| SANS support |                | ❌ | ✅ | ❌ | ❌ | ❌ |
+| SANS support                  | ❌ | ✅ | ❌ | ❌ | ❌ |
 
 
 <!--- links --->
