@@ -1,11 +1,12 @@
 ### Comparison of various Bragg-edge fitting softwares
 
 List of softwares:
-[GUI-RITS] : GUI software from J-PARC based on RITS
-[nbragg] : Python library from Tsviki based on NCrystal
-[iBeatles] : GUI software from SNS based on NCrystal
-[ToFImaging] : Python library from PSI
-[EasyImaging] : GUI and Python library from ESS using both RITS and NCrystal
+[GUI-RITS] GUI software from J-PARC based on RITS
+[nbragg] Python library from Tsviki based on NCrystal
+[iBeatles] GUI software from SNS based on NCrystal
+[ToFImaging] Python library from PSI
+[EasyImaging] GUI and Python library from ESS using both RITS and NCrystal
+
 
 | | **GUI-RITS** | **nbrag** | **iBeatles** | **ToFImaging** | **EasyImaging** |
 |-|-|-|-|-|
