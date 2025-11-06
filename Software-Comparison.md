@@ -9,7 +9,7 @@ List of softwares: <br>
 
 | | **GUI-RITS** | **nbrag** | **iBeatles** | **ToFImaging** | **EasyImaging** |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| | Content Cell  | Content Cell  | Content Cell | Content Cell | Content Cell |
+| Python Library                | ❌ | ✅ | ❌ | ✅ | ✅ |
 | | Content Cell  | Content Cell  | Content Cell | Content Cell | Content Cell |
 
 
