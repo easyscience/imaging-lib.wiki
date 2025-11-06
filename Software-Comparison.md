@@ -11,7 +11,7 @@ List of softwares: <br>
 | :------ | :------: | :------: | :------: | :------: | :------: |
 | Python Library                | ❌ | ✅ | ❌ | ✅ | ✅ |
 | Grapical User Interface (GUI) | ✅ | ❌ | ✅ | ❌ | ✅ |
-| Maintained                    | ✅ | ✅ | ❌ | ❌ | ✅ |
+| Maintained                    | ✅ | ❌ | ❌ | ❌ | ✅ |
 | Selection of ROI              | ❌ | ❌ | ✅ | ❌ | ✅ |
 | Multiple physics backends     | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Multiple fitting engines      | ❌ | ❌ | ❌ | ❌ | ✅ |
