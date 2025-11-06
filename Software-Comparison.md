@@ -8,7 +8,7 @@ List of softwares: <br>
 [EasyImaging] - GUI and Python library from ESS using both RITS and NCrystal <br>
 
 | | GUI-RITS| nbrag | iBeatles | ToFImaging | EasyImaging |
-|:---|---|---|---|---|
+|---|---|---|---|---|
 | Python Library                | ❌ | ✅ | ❌ | ✅ | ✅ |
 | Grapical User Interface (GUI) | ✅ | ❌ | ✅ | ❌ | ✅ |
 | Maintained |                  | ✅ | ✅ | ❌ | ❌ | ✅ |
